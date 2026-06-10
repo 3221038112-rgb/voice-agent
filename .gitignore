@@ -1,0 +1,5 @@
+.env
+visitors.db
+ngrok_url.txt
+__pycache__/
+*.pyc
