@@ -4,6 +4,13 @@
 
 ---
 
+## 🎬 演示
+
+- 📹 [演示视频](demo/telephone.mp4) — 拨打电话到微信推送全流程
+- 🎵 [通话录音](demo/telephone.wav) — VAPI通话音频
+
+---
+
 ## 架构
 
 ```
@@ -11,7 +18,7 @@
                       │                      │
                   OpenAI STT              SQLite
                   OpenAI LLM
-                  Deepgram TTS
+                  Vapi TTS
 ```
 
 | 层 | 选型 | 说明 |
@@ -74,7 +81,11 @@ voice-agent/
 ├── go.py            # 一键启动 (FastAPI + ngrok)
 ├── requirements.txt
 ├── .env.example
-└── .gitignore
+├── .gitignore
+├── demo/
+│   ├── telephone.mp4
+│   └── telephone.wav
+└── README.md
 ```
 
 ---
